@@ -1,4 +1,3 @@
-using System.ComponentModel;
 using System.Runtime.InteropServices;
 using WardGame.Models;
 
@@ -10,7 +9,7 @@ namespace WardGame.Services;
 /// </summary>
 public sealed class DisplayModeService
 {
-    private const int EnumCurrentSettings = -1;
+    private const uint EnumCurrentSettings = 0xFFFFFFFF;
 
     public IReadOnlyList<DisplayMode> GetAvailableModes()
     {
