@@ -8,5 +8,9 @@
     <AssemblyName>WardGame</AssemblyName>
     <RootNamespace>WardGame</RootNamespace>
     <Version>0.1.0</Version>
+    <ApplicationIcon>Assets\WardGame.ico</ApplicationIcon>
   </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\WardGame.ico" />
+  </ItemGroup>
 </Project>

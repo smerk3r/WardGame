@@ -1,7 +1,7 @@
 <Window x:Class="WardGame.MainWindow"
  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
- Title="WardGame" Height="760" Width="1180" MinHeight="650" MinWidth="980"
+ Title="WardGame" Icon="pack://application:,,,/Assets/WardGame.ico" Height="760" Width="1180" MinHeight="650" MinWidth="980"
  WindowStartupLocation="CenterScreen" Background="{StaticResource Bg}" Foreground="White">
  <Grid Margin="18">
   <Grid.ColumnDefinitions><ColumnDefinition Width="220"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
