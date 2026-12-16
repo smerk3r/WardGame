@@ -1,0 +1,20 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Installer output
+Installer/Output/
+*.exe
+*.msi
+
+# Local settings and secrets
+*.local.json
+.env
+.env.*
+!.env.example
