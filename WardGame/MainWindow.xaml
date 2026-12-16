@@ -21,7 +21,7 @@
      <Button Content="🎮   Игры" Click="Games_Click"/>
      <Button Content="⚙   Настройки" Click="Settings_Click"/>
     </StackPanel>
-    <TextBlock DockPanel.Dock="Bottom" Text="WARDGAME  •  v0.1.0" Foreground="#857995" Margin="8" VerticalAlignment="Bottom"/>
+    <TextBlock DockPanel.Dock="Bottom" Text="WARDGAME  •  v0.2.0" Foreground="#857995" Margin="8" VerticalAlignment="Bottom"/>
    </DockPanel>
   </Border>
   <Border Grid.Column="1" Background="{StaticResource Panel}" CornerRadius="18" Padding="26">
